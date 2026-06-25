@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS EYE",
+  "description": "A cinematic futuristic AI assistant control chamber floating in cyberspace. Features a massive holographic eye, advanced simulation engines, and a real-time neural terminal powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
